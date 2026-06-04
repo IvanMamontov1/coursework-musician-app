@@ -1,0 +1,45 @@
+# Include only project source
+# Ignore everything except backend and frontend
+*
+!.gitignore
+!README.md
+!musician-app-backend/
+!musician-app-backend/**
+!musician-app-frontend/
+!musician-app-frontend/**
+!screenshots/
+!screenshots/**
+
+# Dependencies (in both)
+node_modules/
+
+# Build
+dist/
+build/
+.next/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+
+# Coverage
+coverage/
